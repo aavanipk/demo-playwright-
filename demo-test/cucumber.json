@@ -1,0 +1,14 @@
+{
+    "default": {
+        "formatOptions": {
+            "snippetInterface": "async-await"
+        },
+        "paths": [
+            "src/test/features/login.feature"
+        ],
+        "dryRun": true,
+        "import": [
+            "src/test/steps/*.ts"
+        ]
+    }
+}
